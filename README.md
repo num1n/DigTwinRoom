@@ -124,15 +124,15 @@ docs/      Architecture and technical documentation
 ## Development Roadmap
 
 - [x] Repository and MQTT contract
-- [ ] Docker infrastructure
-- [ ] PostgreSQL schema
-- [ ] MQTT subscriber
-- [ ] Sensor simulator
-- [ ] FastAPI and WebSocket
-- [ ] Blender room model
-- [ ] Three.js interface
-- [ ] Physical ESP32 integration
-- [ ] Final testing and demonstration
+- [x] Docker infrastructure
+- [x] PostgreSQL schema
+- [x] MQTT subscriber
+- [x] Sensor simulator
+- [x] FastAPI and WebSocket
+- [x] Blender room model
+- [x] Three.js interface
+- [x] Physical ESP32 integration
+- [x] Final testing and demonstration
 
 ## Project Team
 
